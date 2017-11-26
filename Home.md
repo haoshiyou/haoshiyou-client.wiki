@@ -1,13 +1,8 @@
-Welcome to the rent.zzn.im wiki!
+## Developer 
+### Code Commit Procedure
 
-# Engineering
-## Development
-1. Install all dependencies
-    # Under root directory
-    /root-dir$                    npm install
-    /root-dir/haoshiyou-api$      npm install
-    /root-dir/haoshiyou-ionic$    npm install
-2. Start a local server (API + Web Client)
-    /root-dir$                    foreman start
-3. Push to heroku
-    /root-dir$ git push heroku
+1. Check out source "dev" branch to local
+2. Develop in local(on your laptop) branch named "dev-<username>"
+3. Merger your local "dev" with your "dev-<username>"
+4. git push your local "dev" to source "dev"
+5. use "Pull Request" + CI to merge to source "master"
