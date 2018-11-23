@@ -1,3 +1,10 @@
+## Big Re-Write WishList
+ - [ ] Use [WebComponent](https://www.webcomponents.org/) to support cross-framework (React, Ionic, VueJS) refactoring
+ - [ ] Server-Side-Render so it can be more Search Engine Crawling friendly.
+ - [ ] Full-Text Search
+ - [ ] Better ID system `Contact` to `Profile` 1toMany
+ - [ ] Full Event Support  
+
 (updated 2017-11-26)
 ## Developer 
 ### Code Commit Procedure
